@@ -4,7 +4,7 @@ $usuario = "jaime";
 $password = "1234";
 $bd = "prueba";
 
-$id = 1;
+$id = 2;
 
 
 //Hacemos un try catch para controlar los errores con la bdd

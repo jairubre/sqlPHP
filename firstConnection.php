@@ -11,7 +11,7 @@ try {
     $resultado = $conexion->query("SHOW TABLES LIKE 'user'");
     //Comprobamos si la tabla existe
     if ($resultado->num_rows == 0) {
-       /*  $conexion->query("DROP TABLE IF EXISTS user");
+       /*$conexion->query("DROP TABLE IF EXISTS user");
         echo "se ha borrado la tabla correctamente";*/
         echo "<br>";
         //Si la tabla no existe la creamos 
@@ -21,8 +21,12 @@ try {
         email VARCHAR(250)
         )");
     } else {
-        //Como la tabla ya existe introducimos usuarios
-        $conexion->query("INSERT INTO user (name, email) VALUES ('jaime', 'jaime@correo.com')");
+        $nombre="Jaime";
+        $email="Jaime@gmail.com";
+        $sql=("INSERT INTO user (name,email) VALUES (?,?)");
+        $stmt = $conexion->prepare($sql);
+        $stmt->bind_param("ss",$nombre,$email);
+        $stmt->execute();
         echo "Usuario insertado";
     }
 

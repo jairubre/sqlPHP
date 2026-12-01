@@ -5,7 +5,7 @@ $password = "1234";
 $bd = "prueba";
 
 $nuevoEmail = "ros@gmail.com";
-$id = 1;
+$id = 3;
 
 
 //Hacemos un try catch para controlar los errores con la bdd
