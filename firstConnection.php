@@ -21,7 +21,7 @@ try {
         email VARCHAR(250)
         )");
     } else {
-        $nombre="Jaime";
+        $nombre="jaime";
         $email="Jaime@gmail.com";
         $sql=("INSERT INTO user (name,email) VALUES (?,?)");
         $stmt = $conexion->prepare($sql);
